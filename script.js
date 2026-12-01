@@ -20,8 +20,8 @@ const PAGE_LINKS = {
   Use a Google Drive share link, PDF URL, or another public file link.
 */
 const PAPERS = [
-  { title: "2026 AL CHEMISTRY FULL PAPER", year: "2026", subject: "Chemistry", viewLink: "#", downloadLink: "#" },
-  { title: "2026 AL CHEMISTRY ESSAY PART B", year: "2026", subject: "Chemistry", viewLink: "#", downloadLink: "#" },
+  { title: "2026 AL CHEMISTRY FULL PAPER", year: "2026", subject: "Chemistry", viewLink: "https://drive.google.com/file/d/1aAjOrpXuheXldhCeo2303JV_EkGugEjq/view?usp=drivesdk", downloadLink: "https://drive.google.com/file/d/1aAjOrpXuheXldhCeo2303JV_EkGugEjq/view?usp=drivesdk" },
+  { title: "2026 AL CHEMISTRY ESSAY PART B", year: "2026", subject: "Chemistry", viewLink: "https://winter-frog-1fef.smartclassroom-lk-com.workers.dev", downloadLink: "https://winter-frog-1fef.smartclassroom-lk-com.workers.dev" },
   { title: "2025 AL CHEMISTRY FULL PAPER | WITH MARKING", year: "2025", subject: "Chemistry", viewLink: "#", downloadLink: "#" },
   { title: "2025 AL CHEMISTRY FULL PAPER", year: "2025", subject: "Chemistry", viewLink: "#", downloadLink: "#" },
   { title: "2025 AL CHEMISTRY ESSAY PAPER", year: "2025", subject: "Chemistry", viewLink: "#", downloadLink: "#" },
